@@ -10,7 +10,7 @@ scriptings:
   - http_request:
       name: bili.vip1
       match: '^https://(grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.app\.playerunite\.v1\.Player/PlayViewUnite'
-      script_url: "https://biliegern.web.zaka.live/bili-vip.js"
+      script_url: "https://raw.githubusercontent.com/Voring/tools/main/bili/bili-vip.js"
       body_required: true
       binary_body: true
       max_size: 8388608
@@ -18,7 +18,7 @@ scriptings:
   - http_response:
       name: bili.vip2
       match: '^https?://app\.bilibili\.com/x/v2/account/'
-      script_url: "https://biliegern.web.zaka.live/bili-myinfo.js"
+      script_url: "https://raw.githubusercontent.com/Voring/tools/main/bili/bili-myinfo.js"
       body_required: true
       max_size: 1048576
       timeout: 30
