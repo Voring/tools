@@ -1,0 +1,24 @@
+name: 哔哩哔哩VIP（Egern 版）
+description: 播放接口会员解锁 + 账号页会员标识。由 Surge 模块移植，逻辑与云端服务一致。
+author: ddgksf2013（Egern 移植版）
+icon: play.tv.fill
+mitm:
+  hostnames:
+    - grpc.biliapi.net
+    - app.bilibili.com
+scriptings:
+  - http_request:
+      name: bili.vip1
+      match: '^https://(grpc\.biliapi\.net|app\.bilibili\.com)/bilibili\.app\.playerunite\.v1\.Player/PlayViewUnite'
+      script_url: "https://biliegern.web.zaka.live/bili-vip.js"
+      body_required: true
+      binary_body: true
+      max_size: 8388608
+      timeout: 60
+  - http_response:
+      name: bili.vip2
+      match: '^https?://app\.bilibili\.com/x/v2/account/'
+      script_url: "https://biliegern.web.zaka.live/bili-myinfo.js"
+      body_required: true
+      max_size: 1048576
+      timeout: 30
