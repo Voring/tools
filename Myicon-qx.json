@@ -1,0 +1,70 @@
+{
+  "name": "Myicon-qx",
+  "description": "Myicon 108x108 QX 兼容版",
+  "icons": [
+    {
+      "name": "Github",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Github.png"
+    },
+    {
+      "name": "Baidu",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/baidu.png"
+    },
+    {
+      "name": "Turrit",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Turrit.PNG"
+    },
+    {
+      "name": "Adguard",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Adguard.png"
+    },
+    {
+      "name": "Meituxiuxiu",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Meituxiuxiu.png"
+    },
+    {
+      "name": "Shixian",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Shixian.png"
+    },
+    {
+      "name": "Rilijiaqi",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Rilijiaqi.png"
+    },
+    {
+      "name": "Falendar",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Falendar.png"
+    },
+    {
+      "name": "Mindkit",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Mindkit.png"
+    },
+    {
+      "name": "Bingo",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Bingo.png"
+    },
+    {
+      "name": "Picsew",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Picsew.png"
+    },
+    {
+      "name": "AssppPro",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/AssppPro.PNG"
+    },
+    {
+      "name": "AllMyBatteries",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/AllMyBatteries.PNG"
+    },
+    {
+      "name": "Flomo",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/Flomo.PNG"
+    },
+    {
+      "name": "123pan",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/123pan.PNG"
+    },
+    {
+      "name": "CloudFlare",
+      "url": "https://raw.githubusercontent.com/Voring/tools/main/icons-qx/CloudFlare.png"
+    }
+  ]
+}
